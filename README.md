@@ -40,9 +40,26 @@ Claude API (Anthropic) + Agent SDK + Custom Legal Knowledge Base
 NIA-Funded Research | 266/266 QC PASS (100%)
 ```
 
-## Links
+## Official Channels / ช่องทางอย่างเป็นทางการ
 
-- [Official Profile](https://thundthornthep-ai.github.io/) | [LAS Website](https://laslegal.co.th)
+> **The following are the ONLY official channels of Dr. Thundthornthep Yamoutai and LAS.**
+> **ช่องทางด้านล่างนี้เป็นช่องทางอย่างเป็นทางการเท่านั้น**
+
+| Channel | Link |
+|---------|------|
+| **Official Profile** | [thundthornthep-ai.github.io](https://thundthornthep-ai.github.io/) |
+| **LAS Website** | [laslegal.co.th](https://laslegal.co.th) |
+| **GitHub** | [github.com/Thundthornthep-ai](https://github.com/Thundthornthep-ai) |
+| **Email** | info@laslegal.co.th |
+| **Office** | 02-095-5635 |
+
+### Security Notice / ประกาศเตือนภัย
+
+> Dr. Thundthornthep and LAS will **never** request money transfers via LINE, Facebook DM, or social media messaging. We will **never** ask for personal banking information through unofficial channels.
+>
+> ดร.ธันย์ธรณ์เทพ และ LAS จะ**ไม่มีนโยบาย**ขอให้โอนเงินผ่าน LINE, Facebook DM หรือข้อความบนโซเชียลมีเดีย และจะ**ไม่ขอ**ข้อมูลบัญชีธนาคารส่วนตัวผ่านช่องทางที่ไม่เป็นทางการ
+>
+> Report suspicious accounts / แจ้งบัญชีปลอม: **info@laslegal.co.th**
 
 ---
 
