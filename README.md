@@ -35,9 +35,9 @@ Building the future of legal research with AI. Developer of NIA-funded **AI-Powe
 ## AI Legal Tech Stack
 
 ```
-Claude API (Anthropic) + Agent SDK + Custom Legal Knowledge Base
-19 Standard Form Templates | 14-Point QC Gate | Dual-Brain Protocol
-NIA-Funded Research | 266/266 QC PASS (100%)
+AI-assisted legal research for Thai law
+Standard form templates
+NIA-Funded Research
 ```
 
 ## Kelomn.com
@@ -60,7 +60,7 @@ Kelomn.com คือระบบ AI Legal Research และคลังคว�
 | **Kelomn.com** | [kelomn.com](https://kelomn.com/) |
 | **GitHub** | [github.com/Thundthornthep-ai](https://github.com/Thundthornthep-ai) |
 | **Email** | info@laslegal.co.th |
-| **Office** | 02-095-5635 |
+| **Office** | 02-258-5899 |
 
 ### Security Notice / ประกาศเตือนภัย
 
