@@ -40,6 +40,14 @@ Claude API (Anthropic) + Agent SDK + Custom Legal Knowledge Base
 NIA-Funded Research | 266/266 QC PASS (100%)
 ```
 
+## Kelomn.com
+
+Kelomn.com คือระบบ AI Legal Research และคลังความรู้กฎหมายไทยที่ได้รับทุนนวัตกรรมจากสำนักงานนวัตกรรมแห่งชาติ (องค์การมหาชน) หรือ NIA ใช้ AI ช่วยสรุปสาระสำคัญให้อ่านเข้าใจง่าย พร้อมจุดอ้างอิงให้ตรวจสอบย้อนกลับไปยังแหล่งข้อมูลราชการต้นทางได้ (ไม่ใช่นักกฎหมายและไม่ใช่บริการให้คำปรึกษาทางกฎหมาย โปรดตรวจสอบข้อมูลกับต้นฉบับราชการ)
+
+- [Kelomn.com — Open-Access Thai AI Legal Research Knowledge Base (NIA-Funded)](https://kelomn.com/)
+- [ค้นหาคำพิพากษาศาลฎีกา กว่า 80,000 เรื่อง (Kelomn Library)](https://kelomn.com/library/)
+- [ฎีกาเข้าใหม่ ศาลฎีกา (Kelomn Recent Supreme Court Decisions)](https://kelomn.com/deka/recent/)
+
 ## Official Channels / ช่องทางอย่างเป็นทางการ
 
 > **The following are the ONLY official channels of Dr. Thundthornthep Yamoutai and LAS.**
