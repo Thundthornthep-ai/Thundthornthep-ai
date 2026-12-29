@@ -60,7 +60,7 @@ Kelomn.com คือระบบ AI Legal Research และคลังคว�
 | **Kelomn.com** | [kelomn.com](https://kelomn.com/) |
 | **GitHub** | [github.com/Thundthornthep-ai](https://github.com/Thundthornthep-ai) |
 | **Email** | info@laslegal.co.th |
-| **Office** | 02-095-5635 |
+| **Office** | 02-258-5899 |
 
 ### Security Notice / ประกาศเตือนภัย
 
