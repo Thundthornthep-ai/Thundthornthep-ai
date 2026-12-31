@@ -1,6 +1,6 @@
 # Dr. Thundthornthep Yamoutai | ดร.ธันย์ธรณ์เทพ แย้มอุทัย
 
-**Founder & Managing Director** | [Legal Advance Solution Co., Ltd. (LAS)](https://laslegal.co.th)
+**Legal Advisor on Business and Investment in Thailand (ที่ปรึกษากฎหมายด้านธุรกิจและการลงทุน)** | [Legal Advance Solution Co., Ltd. (LAS)](https://laslegal.co.th)
 
 ---
 
@@ -42,9 +42,15 @@ NIA-Funded Research
 
 ## Kelomn.com
 
-Kelomn.com คือระบบ AI Legal Research และคลังความรู้กฎหมายไทยที่ได้รับทุนนวัตกรรมจากสำนักงานนวัตกรรมแห่งชาติ (องค์การมหาชน) หรือ NIA ใช้ AI ช่วยสรุปสาระสำคัญให้อ่านเข้าใจง่าย พร้อมจุดอ้างอิงให้ตรวจสอบย้อนกลับไปยังแหล่งข้อมูลราชการต้นทางได้ (ไม่ใช่นักกฎหมายและไม่ใช่บริการให้คำปรึกษาทางกฎหมาย โปรดตรวจสอบข้อมูลกับต้นฉบับราชการ)
+Kelomn.com is an open-access Thai AI Legal Research system for study and reference, funded by NIA Thailand (National Innovation Agency). It unites 7 official Thai government legal and corporate sources in one place: Department of Business Development juristic persons, Revenue Department rulings, Council of State opinions, daily Royal Gazette updates, PDPC decisions, Trade Competition Commission decisions, and Administrative and Constitutional Court decisions, alongside 80,000+ Supreme Court judgments.
+
+Kelomn.com คือระบบ AI Legal Research กฎหมายไทยแบบเปิดเพื่อการศึกษาและอ้างอิง ได้รับทุนจากสำนักงานนวัตกรรมแห่งชาติ (องค์การมหาชน) หรือ NIA รวมแหล่งข้อมูลราชการด้านกฎหมายและนิติบุคคล 7 แหล่งไว้ในที่เดียว ได้แก่ ข้อมูลนิติบุคคลของกรมพัฒนาธุรกิจการค้า ข้อหารือกรมสรรพากร ความเห็นคณะกรรมการกฤษฎีกา ราชกิจจานุเบกษารายวัน คำวินิจฉัยคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล คำวินิจฉัยคณะกรรมการการแข่งขันทางการค้า และคำพิพากษาศาลปกครองและศาลรัฐธรรมนูญ พร้อมคำพิพากษาศาลฎีกากว่า 80,000 เรื่อง ใช้ AI ช่วยสรุปสาระสำคัญให้อ่านเข้าใจง่าย พร้อมจุดอ้างอิงให้ตรวจสอบย้อนกลับไปยังแหล่งข้อมูลราชการต้นทางได้
+
+This is not legal advice. Kelomn is not a lawyer and does not provide legal advice. Please verify all information with official primary government sources. / ข้อมูลนี้ไม่ใช่คำปรึกษาทางกฎหมาย Kelomn ไม่ใช่นักกฎหมายและไม่ให้คำปรึกษาทางกฎหมาย โปรดตรวจสอบกับแหล่งราชการต้นทาง
 
 - [Kelomn.com — Open-Access Thai AI Legal Research Knowledge Base (NIA-Funded)](https://kelomn.com/)
+- [AI Legal Research Hub (Kelomn)](https://kelomn.com/hub?section=ai-research)
+- [Kelomn RSS feed](https://kelomn.com/rss.xml)
 - [ค้นหาคำพิพากษาศาลฎีกา กว่า 80,000 เรื่อง (Kelomn Library)](https://kelomn.com/library/)
 - [ฎีกาเข้าใหม่ ศาลฎีกา (Kelomn Recent Supreme Court Decisions)](https://kelomn.com/deka/recent/)
 
